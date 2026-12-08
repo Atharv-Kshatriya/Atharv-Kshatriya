@@ -32,10 +32,10 @@ Leftover food from caterers and restaurants gets a **food-safety check** first. 
 
 `React` `Vite` `Tailwind` `FastAPI`
 
-## 🏏 And for fun
+## 🏏 And for fun: [IPL Analytics](https://github.com/Atharv-Kshatriya/ipl-analytics)
 
-- **[IPL Score Predictor](https://github.com/Atharv-Kshatriya/ipl-score-predictor):** give it the live match state and it predicts the first-innings total. The linear regression is written from scratch in NumPy, no scikit-learn.
-- **[IPL Data Analysis](https://github.com/Atharv-Kshatriya/ipl-data-analysis):** who really wins IPL matches, and does winning the toss matter?
+- **Score predictor:** give it the live match state and it predicts the first-innings total. The linear regression is written from scratch in NumPy, no scikit-learn.
+- **Data analysis:** who really wins IPL matches, and does winning the toss matter?
 
 ---
 
